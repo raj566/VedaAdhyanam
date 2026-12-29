@@ -1,0 +1,37 @@
+{
+  "app": "Veda Adhyayana",
+  "version": 2,
+  "mantras": [
+    {
+      "id": "example-text-only",
+      "title": "Example (text and timings only)",
+      "category": "Example",
+      "description": "Shows the file format. Attach your own audio in Guru Studio.",
+      "duration": 12,
+      "verses": [
+        {
+          "start": 0,
+          "end": 6,
+          "devanagari": "(first line, Devanagari)",
+          "telugu": "",
+          "iast": "(first line, IAST)",
+          "meaning": "(optional meaning)",
+          "swaraPattern": [
+            0
+          ]
+        },
+        {
+          "start": 6,
+          "end": 12,
+          "devanagari": "(second line, Devanagari)",
+          "telugu": "",
+          "iast": "(second line, IAST)",
+          "meaning": "(optional meaning)",
+          "swaraPattern": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}
