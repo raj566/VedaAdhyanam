@@ -1,5 +1,5 @@
 /* Veda Adhyayana service worker: offline app shell + runtime cache for fonts */
-const VERSION = 'v2.0.0';
+const VERSION = 'v2.2.0';
 const SHELL = `veda-shell-${VERSION}`;
 const RUNTIME = 'veda-runtime';
 const FILES = ['./', 'index.html', 'teacher.html', 'manifest.webmanifest', 'config.json', 'library/manifest.json',
